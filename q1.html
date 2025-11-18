@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Records</title>
+</head>
+<body>
+
+<h2>Student Information Table</h2>
+
+<table border="1" style="width:400px; text-align:center;">
+<tr>
+    <th>Student ID</th>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Gender</th>
+    <th>Marks</th>
+    <th>City</th>
+</tr>
+
+<tr>
+    <td>1</td><td>Maimoona</td><td>18</td><td>Female</td><td>85</td><td>Islamabad</td>
+</tr>
+<tr>
+    <td>2</td><td>Areeba</td><td>20</td><td>Female</td><td>90</td><td>Rawalpindi</td>
+</tr>
+<tr>
+    <td>3</td><td>Mishaal</td><td>17</td><td>Female</td><td>88</td><td>Lahore</td>
+</tr>
+<tr>
+    <td>4</td><td>Umnah</td><td>19</td><td>Female</td><td>92</td><td>Karachi</td>
+</tr>
+<tr>
+    <td>5</td><td>Maryam</td><td>20</td><td>Female</td><td>80</td><td>Peshawar</td>
+</tr>
+</table>
+
+<br>
+
+<button onclick="showStudentInfo()">Show Student Info</button>
+<button onclick="showLabInfo()">Show Lab Info</button>
+<button onclick="myAlert()">Custom Alert</button>
+
+<script>
+function showStudentInfo() {
+    console.log("Displaying student information...");
+    alert("This webpage shows student records.");
+}
+
+function showLabInfo() {
+    console.log("Displaying lab information...");
+    alert("Lab 11 covers HTML, CSS and JavaScript.");
+}
+
+function myAlert() {
+    alert("hi! Maimoona");
+}
+</script>
+
+</body>
+</html>
